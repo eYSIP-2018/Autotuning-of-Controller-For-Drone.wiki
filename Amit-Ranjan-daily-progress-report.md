@@ -1,3 +1,3 @@
 ## Day 1 (enter date)
-* 
+* Include what you have done on this date....research paper links if any....videos if any....
 * 
