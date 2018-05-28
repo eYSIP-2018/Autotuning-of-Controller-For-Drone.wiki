@@ -2,7 +2,7 @@
 
 **Mentors**  : Fayyaz Pocker, Simran bhangu, Vamshi krishna
 
-### Interns: Amit Rajan Kumar, Karthik Vivek Nayak, Mahadev Krishnaji Mishal
+**Interns** : Amit Rajan Kumar, Karthik Vivek Nayak, Mahadev Krishnaji Mishal
 
 ## Abstract:
 
