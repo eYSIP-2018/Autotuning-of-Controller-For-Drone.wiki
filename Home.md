@@ -1,6 +1,6 @@
 # Welcome to the Autotuning-of-Controller-For-Drone wiki!
 
-### Mentors ### : Fayyaz Pocker, Simran bhangu, Vamshi krishna
+***Mentors***  : Fayyaz Pocker, Simran bhangu, Vamshi krishna
 
 ### Interns: Amit Rajan Kumar, Karthik Vivek Nayak, Mahadev Krishnaji Mishal
 
