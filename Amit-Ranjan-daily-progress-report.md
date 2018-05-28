@@ -1,3 +1,3 @@
-# Day 1 (enter date)
+## Day 1 (enter date)
 * 
 * 
