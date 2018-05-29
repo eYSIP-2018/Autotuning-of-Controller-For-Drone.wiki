@@ -1,3 +1,13 @@
-## Day 1 (enter date)
+## 21st - 29th May 2018
 * Include what you have done on this date....research paper links if any....videos if any....
-* 
+* http://wiki.ros.org/ROS/Tutorials
+* http://www.tedusar.eu/files/summerschool2013/ROScheatsheet.pdf
+* https://www.youtube.com/watch?v=Dey7eHOgFoA&index=2&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90
+* https://github.com/eYSIP-2017/eYSIP-2017_Navigation-in-Indoor-Environments-using-drone/blob/master/directory_structure.md
+* https://www.youtube.com/watch?v=UR0hOmjaHp0&list=PLUMWjy5jgHK20UW0yM22HYEUTMJfla7Mb
+* http://www.openbookproject.net/books/bpp4awd/ch04.html
+* https://www.youtube.com/watch?v=UR0hOmjaHp0&list=PLUMWjy5jgHK20UW0yM22HYEUTMJfla7Mb
+* http://brettbeauregard.com/blog/2011/04/improving-the-beginners-pid-introduction/
+* https://en.wikipedia.org/wiki/PID_controller
+* https://myfirstdrone.com/tutorials/how-to-tune-a-quadcopter/
+* http://raw.githubusercontent.com/wiki/gestom/WhyCon/papers/2013_icar_whycon.pdf
