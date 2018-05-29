@@ -11,3 +11,4 @@
 * https://en.wikipedia.org/wiki/PID_controller
 * https://myfirstdrone.com/tutorials/how-to-tune-a-quadcopter/
 * http://raw.githubusercontent.com/wiki/gestom/WhyCon/papers/2013_icar_whycon.pdf
+* Started PID control code for ar drone in gazebo
