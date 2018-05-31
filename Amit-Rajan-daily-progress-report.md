@@ -12,3 +12,14 @@
 * https://myfirstdrone.com/tutorials/how-to-tune-a-quadcopter/
 * http://raw.githubusercontent.com/wiki/gestom/WhyCon/papers/2013_icar_whycon.pdf
 * Started PID control code for ar drone in gazebo
+
+## 30th May 2018
+* Implemented PI control on adrone in gazebo
+* Started working on pluto drone
+* Completed calibration of camera
+
+## 31st May 2018
+* Implemented PID control on ardrone in gazebo
+* Started coding for stabilizing pluto drone at a single point.
+* https://www.youtube.com/watch?v=M-RYyMyRl9g&feature=youtu.be
+* https://www.youtube.com/watch?v=p_IoXcWq8N4
