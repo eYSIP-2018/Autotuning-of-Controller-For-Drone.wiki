@@ -23,3 +23,4 @@
 * Started coding for stabilizing pluto drone at a single point.
 * https://www.youtube.com/watch?v=M-RYyMyRl9g&feature=youtu.be
 * https://www.youtube.com/watch?v=p_IoXcWq8N4
+* http://wiki.ros.org/pluto_drone
