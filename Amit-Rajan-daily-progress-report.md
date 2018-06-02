@@ -24,3 +24,10 @@
 * https://www.youtube.com/watch?v=M-RYyMyRl9g&feature=youtu.be
 * https://www.youtube.com/watch?v=p_IoXcWq8N4
 * http://wiki.ros.org/pluto_drone
+
+## 1st June 2018
+* Coding for pluto drone to stabilize at a point
+
+## 2nd June
+* https://github.com/heethesh/eYSIP-2017_Control_and_Algorithms_development_for_Quadcopter
+ 
