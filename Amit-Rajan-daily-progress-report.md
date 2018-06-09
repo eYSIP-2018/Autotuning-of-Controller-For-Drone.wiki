@@ -30,4 +30,7 @@
 
 ## 2nd June
 * https://github.com/heethesh/eYSIP-2017_Control_and_Algorithms_development_for_Quadcopter
+
+## 3-9th June
+* Implemented PID control on Pluto X drone manually
  
