@@ -36,3 +36,33 @@
 * Simulated hit and error method of PID tuning for localisation of AR Drone on Gazebo.
 * Started working on Ziegler-Nichols method of PID tuning.
 ---
+
+## Date : 30 May 2018 (Day 6)
+
+* Got the pluto drone.
+*Installed the necessary packages required to fly the pluto drone.
+* Camera calibration and hardware testing of drone
+---
+
+## Date : 31 May 2018 (Day 7)
+
+* Started coding to implement localisation of a drone at a given point.
+---
+
+## Date : 1 June 2018 - 5 June 2018 (Day 8,9,10,11,12)
+* Faced lot of Hardware related problems, spent time in trying to rectify it.
+--
+
+## Date : 6 June 2018 (Day 13)
+
+* Prepared the progress presentation 1 ppt.
+* Were able to make the pluto drone fly.
+---
+
+## Date : 7 June 2018 (Day 14)
+* Briefed the gathering at progress presentation-1 of our progress.
+* Achieved localisation of Pluto X drone using hit and try PID
+--
+
+
+
