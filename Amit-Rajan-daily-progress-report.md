@@ -1,5 +1,4 @@
 ## 21st - 29th May 2018
-* Include what you have done on this date....research paper links if any....videos if any....
 * http://wiki.ros.org/ROS/Tutorials
 * http://www.tedusar.eu/files/summerschool2013/ROScheatsheet.pdf
 * https://www.youtube.com/watch?v=Dey7eHOgFoA&index=2&list=PLz8Xi5I9bhzKuFfcQxWvMm9sVCR5Wng90
