@@ -28,9 +28,16 @@
 ## 1st June 2018
 * Coding for pluto drone to stabilize at a point
 
-## 2nd June
+## 2nd June 2018
 * https://github.com/heethesh/eYSIP-2017_Control_and_Algorithms_development_for_Quadcopter
 
-## 3-9th June
+## 3-9th June 2018
 * Implemented PID control on Pluto X drone manually
- 
+
+## 11th June 2018
+* Started Literature survey for PID
+* Created an approximate Mathematic Model for Pluto Drone. 
+https://sites.google.com/site/quadcopterdesignfabrication/system-analysis-and-simulation
+
+## 12th June 2018
+* Started coding for Auto tuning.
