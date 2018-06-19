@@ -26,3 +26,11 @@ Chaser drone task 1.2
 
 ## day8 Tuesday 29/05/2018
 implemented basic PID algorithm (only on P) with trial and error on Task 1.2 of chaser drone.
+
+## day9-18 Wednesday 30/05/2018 to Saturday 09/06/2018
+started working on manual tuning of pluto drone and completed.
+## day 19 Monday 11/06/2018 
+surveyed various method of auto tuning of microcontroller.
+
+## day 20-27 Tuesday 12/06/2018 to Tuesaday 19/06/2018
+implementing autotuning  method.
