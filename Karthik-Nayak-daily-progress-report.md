@@ -62,6 +62,55 @@
 ## Date : 7 June 2018 (Day 14)
 * Briefed the gathering at progress presentation-1 of our progress.
 * Achieved localisation of Pluto X drone using hit and try PID
+
+## Date : 8 June 2018 (Day 15)
+* Started working on designing a better PD architecture.
+* Successful in stabilizing the drone.
+* Discovered there existed steady state error
+
+## Date : 9 June 2018 (Day 16)
+* Started  designing a PID architecture.
+* Faced lot of challenges in handling the KI constant.
+
+## Date : 11 June 2018 (Day 17)
+* Partly successful in designing a complete PID.
+* Started with the concept of auto-tuning.
+* Referred various research papers for the concept of auto-tuninng.
+
+## Date : 12 June 2018 (Day 18)
+* Selected Ziegler-Nichols based approach of auto-tuning.
+* Started coding to implement the algorithm.
+* Hit a roadblock , decided to slightly modify the approach.
+
+## Date : 13 June 2018 (Day 19)
+* Referred aurduino pid autotuning library.
+* Wrote a code to implement the same.
+* Tested it on Pluto X Drone.
+* Got positive results.
+
+## Date : 14 June 2018 (Day 20)
+* Improved the auto-tuning code.
+* Tested the consistency of the outputs.
+* Results were encouraging.
+
+## Date : 15 June 2018 (Day 21)
+* Combined the auto-tuning concept and PID logic to generate the entire structure of the project.
+* Tested it on Pluto X.
+* Results were good.
+
+## Date : 16 June 2018 (Day 22)
+* Found some flaws in the PID logic. 
+* Understood the use of KI in discarding the steady state error.
+* Implemented an improved PID.
+* Results were much better than previous versions.
+
+## Date : 18 June 2018 (Day 23)
+* Simulated the entire auto-tuning and PID logic on AR-Drone in Gazebo.
+* Successfully simulated wavepoint navigation.
+* Attended the workshop on innovative and creative thinking .
+
+
+
 --
 
 
