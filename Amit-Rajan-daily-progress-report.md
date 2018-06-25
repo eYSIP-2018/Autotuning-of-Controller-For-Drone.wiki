@@ -40,3 +40,6 @@ https://sites.google.com/site/quadcopterdesignfabrication/system-analysis-and-si
 
 ## 12th June 2018
 * Started coding for Auto tuning.
+
+## 13th - 25th June
+* 90 % Completion of auto tuning using iteration based method.
