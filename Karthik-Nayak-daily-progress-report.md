@@ -109,6 +109,73 @@
 * Successfully simulated wavepoint navigation.
 * Attended the workshop on innovative and creative thinking .
 
+## Date : 19 - 21 June 2018 (Day 24, 25, 26)
+* Started coding, to implement auto-tuning on Pluto drone.
+
+## Date : 22 June 2018 (Day 27)
+* Successfully implemented auto-tuning of PID for position holding of pluto drone.
+* Briefed the gathering about are progress.(Progress presentation -2)
+
+## Date : 23-25 June 2018 (Day 28, 29)
+* Optimisation of code for better results.
+* Worked on the algorithm to get better and consistent results.
+
+## Date : 26 June 2018 (Day 30)
+* Extended the code for waypoint navigation.
+
+## Date : 27-29 June 2018 (Day 31, 32, 33)
+* The coding was complete.
+* Started testing of the code for various scenarios.
+* Improved the code whenever it failed certain conditions.
+
+## Date : 30 June 2018 (Day 34)
+* Visited Naval Dockyard, Mumbai.
+* Got to know how the Indian Navy works. 
+* Understood the importance of defence forces.
+* Got aware of requirement of new and innovative automation in the dockyard.
+
+## Date : 1 July 2018 (Day 35)
+* Started documentation.
+
+## Date : 2 July 2018 (Day 36)
+* Started taking output graphs required for documentation
+
+## Date : 3 July 2018 (Day 37)
+* Continued documentation.
+* Tested a few drones, so that we wont be short of functional drones on the day of demo (exhibition)
+
+## Date : 4 July 2018 (Day 38)
+* Reported my documentation and progress to my mentor for his inputs.
+* Created a ROS package for testing of magnetometer.
+* Got geared up for the e-YSIP 2018 Project Exhibition.
+
+## Date : 5 July 2018 (Day 39)
+* Demonstrated our project to all the guests who visited our stall.
+* Took the feedback of the guests for further improvement.
+
+## Date : 6 July 2018 (Day 40)
+* Competed documentation.
+* Got clearance certificate from mentor.
+* Official closing of e-YSIP 2018
+
+## Date : 7 July 2018 (Day 41)
+* Worked from home
+* Updated github repo with all the packages used in the project.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 --
