@@ -44,5 +44,5 @@ https://sites.google.com/site/quadcopterdesignfabrication/system-analysis-and-si
 ## 13th - 25th June
 * 90 % Completion of auto tuning using iteration based method.
 
-##26th June - 6th July
+## 26th June - 6th July
 * Completed iteration based auto tuning of drones. 
